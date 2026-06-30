@@ -1,0 +1,99 @@
+.profile-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1300;
+  display: grid;
+  place-items: center;
+  background: color-mix(in oklab, var(--fg) 15%, transparent);
+}
+
+.profile-modal__box {
+  width: min(460px, calc(100vw - var(--s-8)));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--s-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.profile-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profile-modal__title {
+  margin: 0;
+  font-size: var(--fs-heading-sm, 1.1rem);
+  font-weight: 700;
+}
+
+.profile-modal__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: var(--r-sm);
+}
+
+.profile-modal__close:hover {
+  color: var(--fg);
+}
+
+.profile-modal__section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.profile-modal__section-title {
+  margin: 0;
+  font-size: var(--fs-body-sm);
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.profile-modal__row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.profile-modal__label {
+  font-size: var(--fs-body-sm);
+  color: var(--muted);
+  min-width: 56px;
+}
+
+.profile-modal__value {
+  font-size: var(--fs-body-sm);
+}
+
+.profile-modal__value--muted {
+  color: var(--muted);
+}
+
+.profile-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.profile-modal__divider {
+  height: 1px;
+  background: var(--border);
+}
+
+.profile-modal__loading {
+  margin: 0;
+  font-size: var(--fs-body-sm);
+  color: var(--muted);
+  padding: var(--s-2) 0;
+}

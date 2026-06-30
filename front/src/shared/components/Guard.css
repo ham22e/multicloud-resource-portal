@@ -1,0 +1,50 @@
+.session-timeout-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in oklab, var(--overlay) 82%, transparent);
+}
+
+.session-timeout-modal__panel {
+  width: min(440px, calc(100vw - var(--s-7)));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: var(--s-5);
+  box-shadow: var(--shadow-lg);
+}
+
+.session-timeout-modal__title {
+  margin: 0 0 var(--s-2);
+  font-size: var(--fs-title-sm);
+  line-height: 1.2;
+}
+
+.session-timeout-modal__message {
+  margin: 0;
+  font-size: var(--fs-body-xs);
+  line-height: 1.5;
+  color: var(--muted);
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.session-timeout-modal__actions {
+  margin-top: var(--s-4);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.session-timeout-modal__button {
+  height: 34px;
+  padding: 0 var(--s-4);
+  border-radius: var(--r-md);
+  border: 1px solid var(--primary);
+  background: var(--primary);
+  color: var(--primary-contrast);
+  font-weight: 600;
+}

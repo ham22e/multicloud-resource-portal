@@ -1,0 +1,72 @@
+.login-form {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.login-form-card {
+  width: var(--login-card-width);
+  max-width: var(--login-card-max-width);
+  margin: 0 auto;
+}
+
+.login-form-card__header {
+  padding-bottom: var(--s-2);
+}
+
+.login-form-card__body {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.login-form__lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-title-md);
+  line-height: var(--lh-body);
+}
+
+.login-form__input {
+  width: 100%;
+}
+
+.login-form-card__badge {
+  font-size: var(--fs-body-sm);
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.login-form__submit {
+  width: 100%;
+  margin-top: var(--s-2);
+}
+
+.login-form__status-notice {
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-body-sm);
+  line-height: var(--lh-body);
+}
+
+.login-form__status-notice--pending {
+  background: #fffbeb;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+
+.login-form__status-notice--rejected {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+.login-form__status-notice--suspended {
+  background: #fff7ed;
+  color: #9a3412;
+  border: 1px solid #fdba74;
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    gap: var(--s-2);
+  }
+}

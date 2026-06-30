@@ -1,0 +1,3 @@
+# 개발/테스트 의존성 (운영 의존성은 requirements.txt 참고)
+# 설치: pip install -r requirements.txt -r requirements-dev.txt
+pytest

@@ -1,0 +1,229 @@
+.admin-page {}
+
+.admin-page__header {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  margin-bottom: var(--s-5);
+}
+
+.admin-page__title {
+  margin: 0;
+  font-size: var(--fs-heading-md, 1.25rem);
+  font-weight: 600;
+}
+
+.admin-page__tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: var(--s-5);
+}
+
+.admin-page__tab {
+  padding: var(--s-2) var(--s-4);
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: var(--fs-body-md);
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.admin-page__tab:hover {
+  color: var(--text);
+}
+
+.admin-page__tab.is-active {
+  color: var(--accent, var(--primary));
+  border-bottom-color: var(--accent, var(--primary));
+  font-weight: 600;
+}
+
+.admin-page__tab-badge {
+  background: var(--accent, var(--primary));
+  color: #fff;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  line-height: 1.4;
+}
+
+.admin-page__loading,
+.admin-page__empty {
+  color: var(--muted);
+  padding: var(--s-6);
+  text-align: center;
+}
+
+.admin-page__table-wrap {
+  overflow-x: auto;
+}
+
+.admin-page__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-body-sm);
+}
+
+.admin-page__table th,
+.admin-page__table td {
+  padding: var(--s-2) var(--s-3);
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.admin-page__table th {
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--surface-raised, #f9fafb);
+}
+
+.admin-page__row--me td {
+  background: var(--surface-raised, #f9fafb);
+}
+
+.admin-page__cell-email {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-page__cell-date {
+  color: var(--muted);
+  font-size: var(--fs-body-xs, 0.75rem);
+}
+
+.admin-page__cell-username {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+}
+
+.admin-page__me-badge {
+  font-size: 0.65rem;
+  background: var(--accent, var(--primary));
+  color: #fff;
+  border-radius: 4px;
+  padding: 0 4px;
+  line-height: 1.4;
+}
+
+.admin-page__actions {
+  display: flex;
+  gap: var(--s-1);
+  flex-wrap: nowrap;
+}
+
+.admin-page__no-action {
+  color: var(--muted);
+}
+
+/* Status badges */
+.admin-page__status-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.admin-page__status-badge--pending {
+  background: #fef9c3;
+  color: #713f12;
+}
+
+.admin-page__status-badge--active {
+  background: #dcfce7;
+  color: #14532d;
+}
+
+.admin-page__status-badge--rejected {
+  background: #fee2e2;
+  color: #7f1d1d;
+}
+
+.admin-page__status-badge--suspended {
+  background: #ffedd5;
+  color: #7c2d12;
+}
+
+/* Edit modal */
+.admin-edit-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1300;
+  display: grid;
+  place-items: center;
+  background: color-mix(in oklab, var(--fg) 15%, transparent);
+}
+
+.admin-edit-modal__box {
+  width: min(400px, calc(100vw - var(--s-8)));
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--s-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.admin-edit-modal__title {
+  margin: 0;
+  font-size: var(--fs-body-md);
+  font-weight: 700;
+}
+
+.admin-edit-modal__fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.admin-edit-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--s-2);
+}
+
+.admin-edit-modal__error {
+  margin: 0;
+  font-size: var(--fs-body-sm);
+  color: var(--color-danger, var(--danger));
+}
+
+/* Role badges */
+.admin-page__role-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.admin-page__role-badge--user {
+  background: var(--surface-raised, #f3f4f6);
+  color: var(--muted);
+}
+
+.admin-page__role-badge--admin {
+  background: #dbeafe;
+  color: var(--accent-ink);
+}
+
+.admin-page__role-badge--superadmin {
+  background: #ede9fe;
+  color: #4c1d95;
+}
+
+
+

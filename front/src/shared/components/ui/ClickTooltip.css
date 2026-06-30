@@ -1,0 +1,90 @@
+.click-tooltip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.click-tooltip__trigger {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin-left: 4px;
+  color: var(--muted);
+  cursor: pointer;
+  font: inherit;
+  line-height: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+}
+
+.click-tooltip__trigger:hover,
+.click-tooltip__trigger:focus-visible {
+  color: var(--fg);
+  outline: none;
+}
+
+.click-tooltip__panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 40;
+  display: grid;
+  gap: 10px;
+  width: min(420px, 72vw);
+  padding: 12px;
+  border: 1px solid color-mix(in oklab, var(--border) 76%, transparent);
+  border-radius: var(--r-md);
+  background: color-mix(in oklab, var(--bg-soft) 92%, white 8%);
+  box-shadow: var(--shadow-md);
+}
+
+.click-tooltip--end .click-tooltip__panel {
+  left: auto;
+  right: 0;
+}
+
+.click-tooltip__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.click-tooltip__title {
+  color: var(--fg);
+  font-size: 12px;
+}
+
+.click-tooltip__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.click-tooltip__action {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--fg);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.click-tooltip__body {
+  display: block;
+  max-height: 220px;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--fg);
+  font-size: 12px;
+  line-height: 1.45;
+  user-select: text;
+}
+
+@media (max-width: 768px) {
+  .click-tooltip__panel {
+    width: min(320px, calc(100vw - 32px));
+  }
+}

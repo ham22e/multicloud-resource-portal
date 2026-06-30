@@ -1,0 +1,72 @@
+.admin-settings-page__header {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  margin-bottom: var(--s-5);
+}
+
+.admin-settings-page__title {
+  margin: 0;
+  font-size: var(--fs-heading-md, 1.25rem);
+  font-weight: 600;
+}
+
+.admin-config-section {
+  margin-top: var(--s-4);
+  padding: var(--s-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+
+.admin-config-section:first-of-type {
+  margin-top: 0;
+}
+
+.admin-config-section__title {
+  margin: 0;
+  font-size: var(--fs-body-md);
+  font-weight: 700;
+}
+
+.admin-config-section__row {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.admin-config-section__label {
+  font-size: var(--fs-body-sm);
+  color: var(--muted);
+}
+
+.admin-config-section__status {
+  font-size: var(--fs-body-sm);
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.admin-config-section__status.is-set {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.admin-config-section__status.is-unset {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.admin-config-section__desc {
+  font-size: var(--fs-body-sm);
+  color: var(--muted);
+  margin: 0;
+}
+
+.admin-config-section__muted {
+  font-size: var(--fs-body-sm);
+  color: var(--muted);
+}

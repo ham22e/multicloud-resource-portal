@@ -1,0 +1,96 @@
+.subaccount-create-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: grid;
+  place-items: center;
+  padding: var(--s-3);
+}
+
+.subaccount-create-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: color-mix(in oklab, var(--overlay) 42%, transparent);
+}
+
+.subaccount-create-modal__sheet {
+  position: relative;
+  width: min(520px, calc(100vw - var(--s-4)));
+  max-height: min(82vh, 720px);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+  padding: var(--s-3);
+  overflow: auto;
+  display: grid;
+  gap: var(--s-2);
+}
+
+.subaccount-create-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+
+.subaccount-create-modal__title {
+  margin: 0;
+  font-size: var(--fs-body-md);
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.subaccount-create-modal__close {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  width: 30px;
+  height: 30px;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.subaccount-create-modal__feedback {
+  margin: 0;
+  border: 1px solid color-mix(in oklab, #dc2626 32%, var(--border));
+  background: color-mix(in oklab, #dc2626 9%, var(--surface));
+  color: color-mix(in oklab, #dc2626 80%, var(--fg));
+  border-radius: var(--r-sm);
+  padding: 8px 10px;
+  font-size: var(--fs-body-xs);
+  line-height: 1.35;
+}
+
+.subaccount-create-modal__form {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.subaccount-create-modal__field {
+  display: grid;
+  gap: 6px;
+}
+
+.subaccount-create-modal__label {
+  font-size: var(--fs-body-xs);
+  color: var(--muted);
+}
+
+.subaccount-create-modal__value {
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: color-mix(in oklab, var(--bg-soft) 80%, var(--surface));
+  color: var(--fg);
+  padding: 6px 8px;
+  font-size: var(--fs-body-xs);
+}
+
+.subaccount-create-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 2px;
+}

@@ -1,0 +1,83 @@
+.network-object-storage-create-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  place-items: center;
+  padding: var(--s-4);
+}
+
+.network-object-storage-create-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.42);
+  backdrop-filter: blur(3px);
+}
+
+.network-object-storage-create-modal__sheet {
+  position: relative;
+  width: min(430px, calc(100vw - 32px));
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  padding: var(--s-4);
+  box-shadow: var(--shadow-md);
+}
+
+.network-object-storage-create-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  margin-bottom: var(--s-3);
+}
+
+.network-object-storage-create-modal__title {
+  margin: 0;
+  font-size: var(--fs-body-md);
+  font-weight: 700;
+}
+
+.network-object-storage-create-modal__close {
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  color: var(--fg);
+  cursor: pointer;
+}
+
+.network-object-storage-create-modal__form {
+  display: grid;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+
+.network-object-storage-create-modal__help {
+  margin: 0;
+  font-size: var(--fs-body-sm);
+  color: var(--muted);
+}
+
+.network-object-storage-create-modal__feedback {
+  margin: var(--s-2) 0 0;
+  padding: var(--s-1) var(--s-2);
+  border-radius: var(--r-sm);
+  background: color-mix(in oklab, var(--danger) 8%, var(--surface));
+  border: 1px solid color-mix(in oklab, var(--danger) 22%, transparent);
+  color: color-mix(in oklab, var(--danger) 72%, var(--fg));
+  font-size: var(--fs-body-xs);
+  line-height: var(--lh-body);
+  font-weight: 500;
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.network-object-storage-create-modal__actions {
+  margin-top: var(--s-1);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--s-2);
+}

@@ -1,0 +1,10 @@
+/* Provider theme hint — applied only when :root[data-theme="kt"] is set.
+   Currently inert (no code sets data-theme). Aligned to the schematic system. */
+:root[data-theme="kt"] {
+  --accent: var(--provider-kt);
+  --accent-ink: #a3271d;
+  --accent-weak: rgba(217, 45, 32, 0.08);
+  --accent-weak-2: rgba(217, 45, 32, 0.28);
+  --primary: var(--provider-kt);
+  --primary-hover: #b8261b;
+}

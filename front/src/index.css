@@ -1,0 +1,81 @@
+:root {
+  font-family: var(--font-sans);
+  line-height: var(--lh-body);
+  font-weight: 400;
+  font-size: 15px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+select,
+textarea,
+option,
+optgroup {
+  font: inherit;
+  font-family: var(--font-sans);
+}
+
+input::placeholder,
+textarea::placeholder {
+  font: inherit;
+  font-family: var(--font-sans);
+}
+
+input::-webkit-datetime-edit,
+input::-webkit-date-and-time-value,
+input::-webkit-datetime-edit-text,
+input::-webkit-datetime-edit-month-field,
+input::-webkit-datetime-edit-day-field,
+input::-webkit-datetime-edit-year-field,
+input::-webkit-datetime-edit-hour-field,
+input::-webkit-datetime-edit-minute-field,
+input::-webkit-datetime-edit-ampm-field {
+  font: inherit;
+  font-family: var(--font-sans);
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined" !important;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  opacity: 0.9;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background:
+    radial-gradient(70% 90% at 10% 8%, var(--login-bg-accent-a), transparent),
+    radial-gradient(70% 90% at 90% 100%, var(--login-bg-accent-b), transparent),
+    linear-gradient(180deg, var(--login-bg-top) 0%, var(--login-bg-bottom) 100%);
+  color: var(--fg);
+}
+
+#root {
+  min-height: 100dvh;
+  width: 100%;
+  background: transparent;
+}

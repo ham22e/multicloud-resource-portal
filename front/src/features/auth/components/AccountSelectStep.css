@@ -1,0 +1,53 @@
+.account-select-form {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.account-select-card {
+  width: var(--login-card-width);
+  max-width: var(--login-card-max-width);
+  margin: 0 auto;
+}
+
+.account-select-card__body {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.account-select-card__lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-title-md);
+  line-height: var(--lh-body);
+}
+
+.account-select-list {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.account-select-item {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  align-items: center;
+  gap: var(--s-2);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: var(--s-3);
+  background: var(--bg-soft);
+  cursor: pointer;
+}
+
+.account-select-item input {
+  margin: 0;
+}
+
+.account-select-actions {
+  display: flex;
+  gap: var(--s-2);
+}
+
+.account-select-actions > button {
+  flex: 1;
+}

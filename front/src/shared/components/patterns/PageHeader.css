@@ -1,0 +1,32 @@
+.page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s-3);
+  width: 100%;
+}
+
+.page-header__title-wrap {
+  display: grid;
+  gap: 6px;
+}
+
+.page-header__title {
+  margin: 0;
+  font-size: calc(var(--fs-title-md) - 3px);
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  line-height: var(--lh-tight);
+}
+
+.page-header__description {
+  color: var(--muted);
+  font-size: calc(var(--fs-body-sm) - 1px);
+  line-height: 1.4;
+}
+
+.page-header__right {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}

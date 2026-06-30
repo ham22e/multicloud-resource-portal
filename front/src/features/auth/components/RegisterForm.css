@@ -1,0 +1,47 @@
+.register-form {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.register-form-card {
+  width: var(--login-card-width);
+  max-width: var(--login-card-max-width);
+  margin: 0 auto;
+}
+
+.register-form-card__header {
+  padding-bottom: var(--s-2);
+}
+
+.register-form-card__body {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.register-form__input {
+  width: 100%;
+}
+
+.register-form-card__badge {
+  font-size: var(--fs-body-sm);
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.register-form__submit {
+  width: 100%;
+  margin-top: var(--s-2);
+}
+
+.register-form__error {
+  margin: 0;
+  color: var(--danger);
+  font-size: var(--fs-body-sm);
+  line-height: var(--lh-body);
+}
+
+@media (max-width: 480px) {
+  .register-form {
+    gap: var(--s-2);
+  }
+}

@@ -1,0 +1,38 @@
+.app-toast {
+  position: fixed;
+  top: var(--s-6);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1400;
+  min-width: min(520px, calc(100vw - var(--s-8)));
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md);
+  border: 1px solid;
+  box-shadow: var(--shadow-md);
+  background: var(--surface);
+  color: var(--fg);
+  font-size: var(--fs-body-xs);
+  line-height: var(--lh-body);
+}
+
+.app-toast--info {
+  border-color: var(--accent-weak-2);
+  background: color-mix(in oklab, var(--accent) 5%, var(--surface));
+}
+
+.app-toast--success {
+  border-color: color-mix(in oklab, var(--ok) 45%, transparent);
+  background: color-mix(in oklab, var(--ok) 8%, var(--surface));
+}
+
+.app-toast--error {
+  border-color: var(--danger);
+  background: color-mix(in oklab, var(--danger) 10%, var(--surface));
+}
+
+.app-toast__message {
+  margin: 0;
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}

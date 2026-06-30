@@ -1,0 +1,277 @@
+[
+    {
+        "serverSpecCode": "s2-g3a",
+        "cpu": 2,
+        "memory": 8589934592
+    },
+    {
+        "serverSpecCode": "s4-g3a",
+        "cpu": 4,
+        "memory": 17179869184
+    },
+    {
+        "serverSpecCode": "s8-g3a",
+        "cpu": 8,
+        "memory": 34359738368
+    },
+    {
+        "serverSpecCode": "s16-g3a",
+        "cpu": 16,
+        "memory": 68719476736
+    },
+    {
+        "serverSpecCode": "s32-g3a",
+        "cpu": 32,
+        "memory": 137438953472
+    },
+    {
+        "serverSpecCode": "s48-g3a",
+        "cpu": 48,
+        "memory": 206158430208
+    },
+    {
+        "serverSpecCode": "s64-g3a",
+        "cpu": 64,
+        "memory": 274877906944
+    },
+    {
+        "serverSpecCode": "s2-g3",
+        "cpu": 2,
+        "memory": 8589934592
+    },
+    {
+        "serverSpecCode": "s4-g3",
+        "cpu": 4,
+        "memory": 17179869184
+    },
+    {
+        "serverSpecCode": "s8-g3",
+        "cpu": 8,
+        "memory": 34359738368
+    },
+    {
+        "serverSpecCode": "s16-g3",
+        "cpu": 16,
+        "memory": 68719476736
+    },
+    {
+        "serverSpecCode": "s32-g3",
+        "cpu": 32,
+        "memory": 137438953472
+    },
+    {
+        "serverSpecCode": "s48-g3",
+        "cpu": 48,
+        "memory": 206158430208
+    },
+    {
+        "serverSpecCode": "s64-g3",
+        "cpu": 64,
+        "memory": 274877906944
+    },
+    {
+        "serverSpecCode": "c2-g3a",
+        "cpu": 2,
+        "memory": 4294967296
+    },
+    {
+        "serverSpecCode": "c4-g3a",
+        "cpu": 4,
+        "memory": 8589934592
+    },
+    {
+        "serverSpecCode": "c8-g3a",
+        "cpu": 8,
+        "memory": 17179869184
+    },
+    {
+        "serverSpecCode": "c16-g3a",
+        "cpu": 16,
+        "memory": 34359738368
+    },
+    {
+        "serverSpecCode": "c32-g3a",
+        "cpu": 32,
+        "memory": 68719476736
+    },
+    {
+        "serverSpecCode": "c48-g3a",
+        "cpu": 48,
+        "memory": 103079215104
+    },
+    {
+        "serverSpecCode": "c64-g3a",
+        "cpu": 64,
+        "memory": 137438953472
+    },
+    {
+        "serverSpecCode": "c2-g3",
+        "cpu": 2,
+        "memory": 4294967296
+    },
+    {
+        "serverSpecCode": "c4-g3",
+        "cpu": 4,
+        "memory": 8589934592
+    },
+    {
+        "serverSpecCode": "c8-g3",
+        "cpu": 8,
+        "memory": 17179869184
+    },
+    {
+        "serverSpecCode": "c16-g3",
+        "cpu": 16,
+        "memory": 34359738368
+    },
+    {
+        "serverSpecCode": "c32-g3",
+        "cpu": 32,
+        "memory": 68719476736
+    },
+    {
+        "serverSpecCode": "c48-g3",
+        "cpu": 48,
+        "memory": 103079215104
+    },
+    {
+        "serverSpecCode": "c64-g3",
+        "cpu": 64,
+        "memory": 137438953472
+    },
+    {
+        "serverSpecCode": "m2-g3a",
+        "cpu": 2,
+        "memory": 17179869184
+    },
+    {
+        "serverSpecCode": "m4-g3a",
+        "cpu": 4,
+        "memory": 34359738368
+    },
+    {
+        "serverSpecCode": "m8-g3a",
+        "cpu": 8,
+        "memory": 68719476736
+    },
+    {
+        "serverSpecCode": "m16-g3a",
+        "cpu": 16,
+        "memory": 137438953472
+    },
+    {
+        "serverSpecCode": "m32-g3a",
+        "cpu": 32,
+        "memory": 274877906944
+    },
+    {
+        "serverSpecCode": "m48-g3a",
+        "cpu": 48,
+        "memory": 412316860416
+    },
+    {
+        "serverSpecCode": "m2-g3",
+        "cpu": 2,
+        "memory": 17179869184
+    },
+    {
+        "serverSpecCode": "m4-g3",
+        "cpu": 4,
+        "memory": 34359738368
+    },
+    {
+        "serverSpecCode": "m8-g3",
+        "cpu": 8,
+        "memory": 68719476736
+    },
+    {
+        "serverSpecCode": "m16-g3",
+        "cpu": 16,
+        "memory": 137438953472
+    },
+    {
+        "serverSpecCode": "m32-g3",
+        "cpu": 32,
+        "memory": 274877906944
+    },
+    {
+        "serverSpecCode": "m48-g3",
+        "cpu": 48,
+        "memory": 412316860416
+    },
+    {
+        "serverSpecCode": "gp1l4-g3",
+        "cpu": 4,
+        "memory": 51539607552
+    },
+    {
+        "serverSpecCode": "gp1l8-g3",
+        "cpu": 8,
+        "memory": 51539607552
+    },
+    {
+        "serverSpecCode": "gp2l8-g3",
+        "cpu": 8,
+        "memory": 103079215104
+    },
+    {
+        "serverSpecCode": "gp1ls16-g3",
+        "cpu": 16,
+        "memory": 103079215104
+    },
+    {
+        "serverSpecCode": "gp2l16-g3",
+        "cpu": 16,
+        "memory": 103079215104
+    },
+    {
+        "serverSpecCode": "gp4l16-g3",
+        "cpu": 16,
+        "memory": 206158430208
+    },
+    {
+        "serverSpecCode": "gp1ls32-g3",
+        "cpu": 32,
+        "memory": 103079215104
+    },
+    {
+        "serverSpecCode": "gp2ls32-g3",
+        "cpu": 32,
+        "memory": 206158430208
+    },
+    {
+        "serverSpecCode": "gp4l32-g3",
+        "cpu": 32,
+        "memory": 206158430208
+    },
+    {
+        "serverSpecCode": "gp2ls64-g3",
+        "cpu": 64,
+        "memory": 206158430208
+    },
+    {
+        "serverSpecCode": "gp4ls64-g3",
+        "cpu": 64,
+        "memory": 412316860416
+    },
+    {
+        "serverSpecCode": "gp4ls120-g3",
+        "cpu": 120,
+        "memory": 412316860416
+    },
+    {
+        "serverSpecCode": "sfc4-g3",
+        "cpu": 4,
+        "memory": 17179869184
+    },
+    {
+        "serverSpecCode": "sfc8-g3",
+        "cpu": 8,
+        "memory": 34359738368
+    },
+    {
+        "serverSpecCode": "sfc16-g3",
+        "cpu": 16,
+        "memory": 68719476736
+    }
+]

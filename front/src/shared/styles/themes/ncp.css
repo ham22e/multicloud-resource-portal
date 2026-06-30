@@ -1,0 +1,10 @@
+/* Provider theme hint — applied only when :root[data-theme="ncp"] is set.
+   Currently inert (no code sets data-theme). Aligned to the schematic system. */
+:root[data-theme="ncp"] {
+  --accent: var(--provider-ncp);
+  --accent-ink: #0b5e2f;
+  --accent-weak: rgba(22, 163, 74, 0.08);
+  --accent-weak-2: rgba(22, 163, 74, 0.28);
+  --primary: var(--provider-ncp);
+  --primary-hover: #128a3e;
+}

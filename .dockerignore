@@ -1,0 +1,25 @@
+# 파일
+files
+logs
+.env
+
+# Git
+.idea
+.venv
+.git
+.gitignore
+*.md
+
+# Docker 관련
+.dockerignore
+Dockerfile
+*.yaml
+Makefile
+
+front/
+__pycache__/
+*.pyc
+
+# GitHub Actions
+*CLI*.zip
+ncloud-cli/

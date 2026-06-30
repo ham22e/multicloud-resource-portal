@@ -1,0 +1,179 @@
+.network-certificate-create-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  place-items: center;
+  padding: var(--s-4);
+  animation: network-certificate-create-modal__fade-in 0.16s ease;
+}
+
+.network-certificate-create-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    color-mix(in oklab, #6b7280 18%, transparent) 0%,
+    rgba(15, 23, 42, 0.28) 100%
+  );
+  backdrop-filter: blur(3px);
+}
+
+.network-certificate-create-modal__sheet {
+  position: relative;
+  width: min(680px, calc(100vw - 32px));
+  border: 1px solid #d8deea;
+  border-radius: var(--r-lg);
+  background: linear-gradient(180deg, #f7f9fc 0%, var(--surface) 100%);
+  padding: var(--s-4);
+  box-shadow: 0 22px 60px -34px rgba(2, 6, 23, 0.16);
+  animation: network-certificate-create-modal__slide-in 0.2s ease;
+  overflow: hidden;
+}
+
+.network-certificate-create-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  margin-bottom: var(--s-3);
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid #d8deea;
+}
+
+.network-certificate-create-modal__title {
+  margin: 0;
+  font-size: var(--fs-body-md);
+  font-weight: 700;
+}
+
+.network-certificate-create-modal__close {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  color: var(--fg);
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.network-certificate-create-modal__close:hover {
+  background: #eff2f7;
+  transform: rotate(90deg);
+}
+
+.network-certificate-create-modal__close:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.network-certificate-create-modal__form {
+  display: grid;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+
+.network-certificate-create-modal__field {
+  display: grid;
+  gap: 6px;
+}
+
+.network-certificate-create-modal__label {
+  font-size: var(--fs-body-sm);
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.network-certificate-create-modal__field input,
+.network-certificate-create-modal__textarea {
+  min-height: 34px;
+  border: 1px solid #cfd6e3;
+  border-radius: var(--r-md);
+  background: #f8fafc;
+  color: var(--fg);
+  padding: 10px;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.network-certificate-create-modal__textarea {
+  width: 100%;
+  min-height: 118px;
+  resize: vertical;
+  font-family: var(--font-mono, ui-monospace, Menlo, Monaco, "Courier New", monospace);
+  line-height: 1.4;
+}
+
+.network-certificate-create-modal__textarea:focus,
+.network-certificate-create-modal__field input:focus {
+  outline: 2px solid color-mix(in oklab, #6b7280 30%, transparent);
+  outline-offset: 0;
+  border-color: #9aa4b8;
+}
+
+.network-certificate-create-modal__field input:hover,
+.network-certificate-create-modal__field input:focus,
+.network-certificate-create-modal__textarea:hover,
+.network-certificate-create-modal__textarea:focus {
+  background: #f2f5f8;
+  border-color: #9aa4b8;
+}
+
+.network-certificate-create-modal__feedback {
+  margin: 0;
+  padding: var(--s-1) var(--s-2);
+  border-radius: var(--r-sm);
+  background: color-mix(in oklab, var(--danger) 8%, var(--surface));
+  border: 1px solid color-mix(in oklab, var(--danger) 22%, transparent);
+  color: color-mix(in oklab, var(--danger) 72%, var(--fg));
+  font-size: var(--fs-body-xs);
+  line-height: var(--lh-body);
+  font-weight: 500;
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.network-certificate-create-modal__actions {
+  margin-top: var(--s-1);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--s-2);
+}
+
+@media (max-width: 640px) {
+  .network-certificate-create-modal {
+    padding: var(--s-3);
+  }
+
+  .network-certificate-create-modal__sheet {
+    width: calc(100vw - 24px);
+    padding: var(--s-3);
+  }
+
+  .network-certificate-create-modal__actions {
+    flex-direction: column-reverse;
+  }
+}
+
+@keyframes network-certificate-create-modal__fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes network-certificate-create-modal__slide-in {
+  from {
+    transform: translateY(12px) scale(0.98);
+    opacity: 0.86;
+  }
+
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,144 @@
+:root {
+  /* ── fonts ── */
+  --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  /* 전체 글씨체를 Noto Sans KR 하나로 통일 — mono 토큰은 별칭으로 유지(추후 정책 변경 시 이 줄만 되돌리면 됨) */
+  --font-mono: var(--font-sans);
+
+  /* ── surfaces (drafting canvas) ── */
+  --bg: #e9edf2;
+  --bg-soft: #f5f7fa;
+  --surface: #ffffff;
+  --surface-2: #f5f7fa;
+  --overlay: rgba(255, 255, 255, 0.86);
+
+  /* ── text (ink / steel) ── */
+  --fg: #0c1626;
+  --ink: #0c1626;
+  --ink-2: #28394c;
+  --muted: #45576b;
+  --steel: #45576b;
+  --steel-2: #7c8b9c;
+
+  /* ── lines / borders (hairline schematic rule) ── */
+  --border: #d6dde6;
+  --line: #d6dde6;
+  --line-strong: #bcc7d3;
+
+  /* ── brand / accent (blueprint blue) ── */
+  --primary: #1457e6;
+  --primary-hover: #0e45bc;
+  --primary-contrast: #ffffff;
+  --accent: #1457e6;
+  --accent-ink: #0e3fae;
+  --accent-weak: rgba(20, 87, 230, 0.08);
+  --accent-weak-2: rgba(20, 87, 230, 0.28);
+
+  /* ── consequential action (apply / provision) ── */
+  --apply-bg: #0c1626;
+  --apply-hover: #1b2a3e;
+  --apply-fg: #ffffff;
+
+  /* ── semantic / status ── */
+  --danger: #d5443b;
+  --warning: #b5790b;
+  --ok: #1e9e6a;
+  --status-running-fg: #16774e;
+  --status-running-bg: rgba(30, 158, 106, 0.12);
+  --status-pending-fg: #946109;
+  --status-pending-bg: rgba(181, 121, 11, 0.14);
+  --status-error-fg: #b4322b;
+  --status-error-bg: rgba(213, 68, 59, 0.12);
+  --status-stopped-fg: #5a6b7e;
+  --status-stopped-bg: rgba(90, 107, 126, 0.12);
+  --status-unknown-fg: #5a6b7e;
+  --status-unknown-bg: rgba(90, 107, 126, 0.10);
+
+  /* ── provisioning plan diff ── */
+  --diff-add: #1e9e6a;
+  --diff-mod: #b5790b;
+  --diff-del: #d5443b;
+
+  /* ── provider brand (tokenized; was hardcoded in Sidebar) ── */
+  --provider-ncp: #16a34a;
+  --provider-ncp-fg: #ffffff;
+  --provider-kt: #d92d20;
+  --provider-kt-fg: #ffffff;
+
+  /* ── repurposed accent tints (legacy names kept for compatibility) ── */
+  --surface-soft: #f2f5f9;
+  --accent-mint: rgba(30, 158, 106, 0.12);
+  --accent-yellow: rgba(181, 121, 11, 0.14);
+  --accent-lilac: #eef2f8;
+
+  /* ── compat aliases (--color-* naming used by admin components) ── */
+  --color-bg: var(--bg);
+  --color-bg-subtle: var(--surface-2);
+  --color-bg-hover: var(--bg-soft);
+  --color-border: var(--line);
+  --color-text-primary: var(--ink);
+  --color-text-secondary: var(--steel);
+  --color-primary: var(--primary);
+  --color-primary-light: var(--accent-weak);
+  --color-danger: var(--danger);
+  --color-danger-light: var(--status-error-bg);
+
+  /* ── radius (Clean Modern — rounded) ── */
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 12px;
+
+  /* ── shadow (soft elevation) ── */
+  --shadow-sm: 0 1px 3px rgba(12, 22, 38, 0.08), 0 1px 2px rgba(12, 22, 38, 0.04);
+  --shadow-md: 0 6px 16px rgba(12, 22, 38, 0.08), 0 2px 6px rgba(12, 22, 38, 0.05);
+  --shadow-lg: 0 16px 40px rgba(12, 22, 38, 0.14);
+
+  /* ── spacing ── */
+  --s-1: 8px;
+  --s-2: 12px;
+  --s-3: 18px;
+  --s-4: 22px;
+  --s-5: 28px;
+  --s-6: 36px;
+  --s-7: 44px;
+  --s-8: 56px;
+
+  /* ── glass blur (reduced) ── */
+  --blur-sm: 6px;
+  --blur-md: 8px;
+
+  /* ── focus (on-brand, visible) ── */
+  --focus: 0 0 0 3px rgba(20, 87, 230, 0.28);
+
+  /* ── typography ── */
+  --fs-title-xl: 36px;
+  --fs-title-lg: 28px;
+  --fs-title-md: 21px;
+  --fs-title-sm: 15px;
+  --fs-body-md: 15px;
+  --fs-body-sm: 13px;
+  --fs-body-xs: 12px;
+  --lh-tight: 1.24;
+  --lh-body: 1.6;
+
+  /* ── components ── */
+  --field-height: 38px;
+  --field-radius: var(--r-md);
+  --transition-fast: 130ms ease;
+  --transition-base: 200ms ease;
+
+  /* ── login layout ── */
+  --login-page-max-width: 1600px;
+  --login-shell-left-width: 560px;
+  --login-shell-gap: var(--s-8);
+  --login-shell-gutter: var(--s-7);
+  --login-guide-min-width: 520px;
+  --login-card-width: 100%;
+  --login-card-max-width: 520px;
+  --login-mark-size: 64px;
+
+  /* ── login background (schematic) ── */
+  --login-bg-top: #e9edf2;
+  --login-bg-bottom: #eef1f5;
+  --login-bg-accent-a: rgba(20, 87, 230, 0.06);
+  --login-bg-accent-b: rgba(20, 87, 230, 0.04);
+}

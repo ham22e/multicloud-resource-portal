@@ -1,0 +1,40 @@
+### Pycharm Project Files ###
+.idea
+*.idea
+*.idea/*.xml
+.vscode
+
+### Frontend local artifacts ###
+/front/.env.local
+/front/node_modules/
+/front/dist/
+/front/dist-ssr/
+/front/.vite/
+
+### Python ###
+**/__pycache__/*
+.venv
+*.pyc
+__pycache__/
+*.pyo
+
+### 예외 폴더 ###
+files/
+files-dev/
+logs/
+logs-dev/
+fw_data/
+mysql/
+
+*.log
+.DS_Store
+.env
+.env.local
+.env.dev
+Makefile
+
+
+.pytest_cache/
+docs/
+migrations/
+

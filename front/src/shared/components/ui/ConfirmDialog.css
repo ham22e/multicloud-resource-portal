@@ -1,0 +1,50 @@
+.app-confirm-dialog__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1300;
+  display: grid;
+  place-items: center;
+  background: color-mix(in oklab, var(--fg) 15%, transparent);
+}
+
+.app-confirm-dialog__box {
+  width: min(420px, calc(100vw - var(--s-8)));
+  padding: var(--s-4);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+.app-confirm-dialog__title {
+  margin: 0 0 6px;
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.app-confirm-dialog__message,
+.app-confirm-dialog__subline {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: var(--fs-body-xs);
+  white-space: pre-line;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.app-confirm-dialog__subline {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.app-confirm-dialog__actions {
+  margin-top: var(--s-3);
+  display: inline-flex;
+  justify-content: flex-end;
+  gap: var(--s-2);
+  width: 100%;
+}
+
+.app-confirm-dialog__actions > button {
+  min-width: 82px;
+}

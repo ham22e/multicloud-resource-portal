@@ -1,0 +1,54 @@
+.list-toolbar {
+  display: flex;
+  gap: var(--s-3);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--s-4) var(--s-5);
+  background: var(--surface);
+  border: 1px solid color-mix(in oklab, var(--border) 80%, transparent);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+
+.list-toolbar__left {
+  display: flex;
+  gap: var(--s-2);
+  align-items: center;
+}
+
+.list-toolbar__right {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.list-toolbar__query {
+  width: 360px;
+  max-width: min(360px, 60vw);
+  height: var(--field-height);
+  border: 1px solid var(--border);
+  border-radius: var(--field-radius);
+  padding: 0 var(--s-3);
+  font-size: var(--fs-body-sm);
+  background: var(--surface);
+  color: var(--fg);
+}
+
+.list-toolbar__query:focus {
+  outline: none;
+  box-shadow: var(--focus);
+  border-color: color-mix(in oklab, var(--primary) 20%, var(--border));
+}
+
+@media (max-width: 760px) {
+  .list-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .list-toolbar__right,
+  .list-toolbar__left {
+    width: 100%;
+  }
+}

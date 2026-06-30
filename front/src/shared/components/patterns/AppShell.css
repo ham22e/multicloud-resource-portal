@@ -1,0 +1,43 @@
+.app-shell {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell__main {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: var(--s-5) var(--s-6);
+  display: grid;
+  gap: var(--s-4);
+  align-content: start;
+}
+
+.app-shell__backdrop {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .app-shell__main {
+    padding: var(--s-4);
+  }
+
+  .app-shell__backdrop {
+    position: fixed;
+    inset: 58px 0 0;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    background: color-mix(in oklab, var(--fg) 14%, transparent);
+    z-index: 20;
+  }
+
+  .app-shell.is-nav-open .app-shell__backdrop {
+    display: block;
+  }
+}
